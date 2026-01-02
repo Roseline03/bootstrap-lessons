@@ -4,8 +4,63 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Utility Classes & Buttons</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <style>.box{width: 75px; height: 75px;}</style>
 </head>
 <body>
-  
+
+  <h2>Utility Classes</h2>
+  <h4>Margin and Padding</h4>
+  <div class="text-white bg-primary mt-4">This is a div with margin top</div>
+  <div class="text-white bg-primary mb-4">This is a div with margin bottom</div>
+  <div class="bg-secondary text-white px-5">This is a text with padding.</div>
+  <div class="bg-secondary text-white py-5">This is a text with padding.</div>
+  <div class="bg-primary text-white my-5">This is a text with margin top and bottom.</div>
+  <div class="bg-primary text-white mx-5">This is a text with margin left and right.</div>
+  <div class="bg-primary text-white ms-5">This is a text with margin left.</div>
+  <div class="bg-primary text-white me-5">This is a text with margin right.</div>
+  <!-- <div class="text-white bg-primary" style="height: 100px;"> <p class="my-auto">This is a div with margin top auto</p></div> -->
+<hr>
+<h2>Borders</h2>
+<div class="p-2 border border-4 rounded-pill mx-5 border-danger">This is a div with a border</div>
+<div class="box bg-info rounded-circle shadow-lg"></div>
+<hr>
+<h2>Buttons</h2>
+<button class="btn">Base Button</button>
+<button class="btn btn-primary disabled" disabled>Primary Button</button>
+<button class="btn btn-warning">Warning Button</button>
+<button class="btn btn-danger">Danger Button</button>
+<hr>
+<h3>Links as Button</h3>
+<a class="btn">Base Button</a>
+<a class="btn btn-primary">Primary Button</a>
+<a class="btn btn-warning">Warning Button</a>
+<a class="btn btn-danger">Danger Button</a>
+<hr>
+<h3>Outlined buttons</h3>
+<button class="btn">Base Button</button>
+<button class="btn btn-outline-primary btn-sm">Primary Button</button>
+<button class="btn btn-outline-warning btn-lg">Warning Button</button>
+<button class="btn btn-outline-danger">Danger Button</button>
+<hr>
+
+<h3>Button Group</h3>
+<div class="btn-group-vertical">
+<!-- <button class="btn">Base Button</button> -->
+<button class="btn btn-primary">Primary Button</button>
+<button class="btn btn-warning">Warning Button</button>
+<button class="btn btn-danger">Danger Button</button>
+</div>
+<hr>
+<div class="btn-group" role="group" aria-label="Vertical radio toggle button group">
+  <input type="radio" class="btn-check" name="vbtn-radio" id="vbtn-radio1" autocomplete="off" checked>
+  <label class="btn btn-outline-danger" for="vbtn-radio1">1</label>
+  <input type="radio" class="btn-check" name="vbtn-radio" id="vbtn-radio2" autocomplete="off">
+  <label class="btn btn-outline-danger" for="vbtn-radio2">2</label>
+  <input type="radio" class="btn-check" name="vbtn-radio" id="vbtn-radio3" autocomplete="off">
+  <label class="btn btn-outline-danger" for="vbtn-radio3">3</label>
+</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>
 </html>
